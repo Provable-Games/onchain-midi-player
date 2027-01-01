@@ -55,7 +55,7 @@ jobs:
           tool-versions: .tool-versions
           cache: false
 
-      - uses: foundry-rs/setup-snfoundry@16e23ddd0e2845f38727c92f4b913a7b728cda9e # v6.0.0
+      - uses: foundry-rs/setup-snfoundry@375610cdd37e7ea1271b527ba7ddcc317f7e0fae # v6.0.1
         with:
           tool-versions: .tool-versions
 
@@ -118,7 +118,7 @@ jobs:
         id: detect
         run: bash .github/scripts/ci-detect.sh
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -165,7 +165,7 @@ jobs:
         id: detect
         run: bash .github/scripts/ci-detect.sh
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
@@ -249,7 +249,7 @@ jobs:
         id: detect
         run: bash .github/scripts/ci-detect.sh
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
